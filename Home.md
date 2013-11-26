@@ -8,3 +8,6 @@ Welcome to the simbody wiki!
         return 0;
     }
 ```
+
+~~Don't do this~~
+But this is OK.
