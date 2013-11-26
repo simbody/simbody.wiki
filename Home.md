@@ -1,4 +1,5 @@
 Welcome to the simbody wiki!
+***
 
     #include <cstdio>
     int main() {
